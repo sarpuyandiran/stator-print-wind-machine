@@ -1,5 +1,7 @@
 # Multi-tool machine for 3D printing and needle winding of motor stators
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25686928.svg)](https://doi.org/10.5281/zenodo.25686928)
+
 Models, code and simulation data of a machine concept. One machine prints a stator core in iron-filled PLA, prints a holder made for that stator, lifts the stator onto the holder and winds it with a needle.
 
 **Status: concept and simulation. The machine has not been built, and no wire has been wound.** Dimensions, speeds and temperatures are design values. Have a qualified person check the design, above all the mains wiring and the safety circuit, before anything is built or used.

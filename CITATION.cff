@@ -7,6 +7,7 @@ authors:
     given-names: Ali Sarp
     affiliation: Czech Technical University in Prague
 version: 1.0.0
+doi: 10.5281/zenodo.25686928
 date-released: "2026-12-27"
 license: MIT
 repository-code: https://github.com/sarpuyandiran/stator-print-wind-machine
