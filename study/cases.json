@@ -1,0 +1,773 @@
+[
+ {
+  "id": "G1A",
+  "stator": {
+   "R": 25,
+   "root": 16,
+   "bore": 10,
+   "Q": 9,
+   "neck": 4,
+   "h": 25,
+   "gap": 3
+  },
+  "wire": 0.5,
+  "needle": 1.5,
+  "fill": 0.25,
+  "poles": 8,
+  "kw": 0.9452,
+  "fit": 79,
+  "turns": 20,
+  "bad": [],
+  "tight": [],
+  "tower": 63.7,
+  "wire_m": 11.6,
+  "planned_build": 1.12,
+  "clear": {
+   "iron": 0.655,
+   "tower": 0.721,
+   "coil": 1.28,
+   "holder": 2.963
+  },
+  "file": [],
+  "gate2": true,
+  "input": true
+ },
+ {
+  "id": "G1B",
+  "stator": {
+   "R": 25,
+   "root": 16,
+   "bore": 10,
+   "Q": 9,
+   "neck": 4,
+   "h": 25,
+   "gap": 3
+  },
+  "wire": 0.5,
+  "needle": 1.5,
+  "fill": 0.5,
+  "poles": 10,
+  "kw": 0.9452,
+  "fit": 79,
+  "turns": 40,
+  "bad": [],
+  "tight": [],
+  "tower": 64.8,
+  "wire_m": 24.1,
+  "planned_build": 2.24,
+  "clear": {
+   "iron": 0.655,
+   "tower": 0.738,
+   "coil": 1.28,
+   "holder": 3
+  },
+  "file": [],
+  "gate2": true,
+  "input": true
+ },
+ {
+  "id": "G1C",
+  "stator": {
+   "R": 25,
+   "root": 16,
+   "bore": 10,
+   "Q": 9,
+   "neck": 4,
+   "h": 25,
+   "gap": 3
+  },
+  "wire": 0.4,
+  "needle": 1.2,
+  "fill": 0.75,
+  "poles": 8,
+  "kw": 0.9452,
+  "fit": 128,
+  "turns": 96,
+  "bad": [],
+  "tight": [
+   "96 turns wanted, about 128 is the limit"
+  ],
+  "tower": 65.8,
+  "wire_m": 60.7,
+  "planned_build": 3.18,
+  "clear": {
+   "iron": 0.809,
+   "tower": 0.798,
+   "coil": 0.686,
+   "holder": 2.784
+  },
+  "file": [],
+  "gate2": true,
+  "input": true
+ },
+ {
+  "id": "G2A",
+  "stator": {
+   "R": 30,
+   "root": 20,
+   "bore": 12,
+   "Q": 12,
+   "neck": 3,
+   "h": 15,
+   "gap": 3
+  },
+  "wire": 0.5,
+  "needle": 1.5,
+  "fill": 0.25,
+  "poles": 10,
+  "kw": 0.933,
+  "fit": 91,
+  "turns": 23,
+  "bad": [],
+  "tight": [],
+  "tower": 53.7,
+  "wire_m": 11.6,
+  "planned_build": 1.12,
+  "clear": {
+   "iron": 0.693,
+   "tower": 1.5,
+   "coil": 1.28,
+   "holder": 2.93
+  },
+  "file": [],
+  "gate2": true,
+  "input": true
+ },
+ {
+  "id": "G2B",
+  "stator": {
+   "R": 30,
+   "root": 20,
+   "bore": 12,
+   "Q": 12,
+   "neck": 3,
+   "h": 15,
+   "gap": 3
+  },
+  "wire": 0.5,
+  "needle": 1.5,
+  "fill": 0.5,
+  "poles": 14,
+  "kw": 0.933,
+  "fit": 91,
+  "turns": 46,
+  "bad": [],
+  "tight": [],
+  "tower": 54.7,
+  "wire_m": 24.6,
+  "planned_build": 2.24,
+  "clear": {
+   "iron": 0.693,
+   "tower": 1.5,
+   "coil": 1.28,
+   "holder": 3
+  },
+  "file": [],
+  "gate2": true,
+  "input": true
+ },
+ {
+  "id": "G2C",
+  "stator": {
+   "R": 30,
+   "root": 20,
+   "bore": 12,
+   "Q": 12,
+   "neck": 3,
+   "h": 15,
+   "gap": 3
+  },
+  "wire": 0.4,
+  "needle": 1.2,
+  "fill": 0.75,
+  "poles": 10,
+  "kw": 0.933,
+  "fit": 143,
+  "turns": 107,
+  "bad": [],
+  "tight": [
+   "107 turns wanted, about 143 is the limit"
+  ],
+  "tower": 55.7,
+  "wire_m": 61.6,
+  "planned_build": 3.18,
+  "clear": {
+   "iron": 0.84,
+   "tower": 1.35,
+   "coil": 0.792,
+   "holder": 3
+  },
+  "file": [],
+  "gate2": true,
+  "input": true
+ },
+ {
+  "id": "G3A",
+  "stator": {
+   "R": 40,
+   "root": 27,
+   "bore": 18,
+   "Q": 12,
+   "neck": 5,
+   "h": 20,
+   "gap": 3.4
+  },
+  "wire": 0.5,
+  "needle": 1.5,
+  "fill": 0.25,
+  "poles": 10,
+  "kw": 0.933,
+  "fit": 164,
+  "turns": 41,
+  "bad": [
+   "The teeth are too long for this needle arm. Fit a longer arm and change reach in machine.js"
+  ],
+  "tight": [],
+  "tower": 59.3,
+  "wire_m": 27.7,
+  "planned_build": 1.68
+ },
+ {
+  "id": "G3B",
+  "stator": {
+   "R": 40,
+   "root": 27,
+   "bore": 18,
+   "Q": 12,
+   "neck": 5,
+   "h": 20,
+   "gap": 3.4
+  },
+  "wire": 0.5,
+  "needle": 1.5,
+  "fill": 0.5,
+  "poles": 14,
+  "kw": 0.933,
+  "fit": 164,
+  "turns": 82,
+  "bad": [
+   "The teeth are too long for this needle arm. Fit a longer arm and change reach in machine.js"
+  ],
+  "tight": [],
+  "tower": 60.3,
+  "wire_m": 59.4,
+  "planned_build": 2.8
+ },
+ {
+  "id": "G3C",
+  "stator": {
+   "R": 40,
+   "root": 27,
+   "bore": 18,
+   "Q": 12,
+   "neck": 5,
+   "h": 20,
+   "gap": 3.4
+  },
+  "wire": 0.4,
+  "needle": 1.2,
+  "fill": 0.75,
+  "poles": 10,
+  "kw": 0.933,
+  "fit": 255,
+  "turns": 191,
+  "bad": [
+   "The teeth are too long for this needle arm. Fit a longer arm and change reach in machine.js"
+  ],
+  "tight": [
+   "191 turns wanted, about 255 is the limit"
+  ],
+  "tower": 61.5,
+  "wire_m": 149.9,
+  "planned_build": 4.09
+ },
+ {
+  "id": "G4A",
+  "stator": {
+   "R": 32.5,
+   "root": 22,
+   "bore": 14,
+   "Q": 15,
+   "neck": 3,
+   "h": 18,
+   "gap": 3
+  },
+  "wire": 0.5,
+  "needle": 1.5,
+  "fill": 0.25,
+  "poles": 16,
+  "kw": 0.9514,
+  "fit": 77,
+  "turns": 19,
+  "bad": [],
+  "tight": [],
+  "tower": 56.7,
+  "wire_m": 13.6,
+  "planned_build": 1.12,
+  "clear": {
+   "iron": 0.684,
+   "tower": 1.5,
+   "coil": 1.28,
+   "holder": 3
+  },
+  "file": [],
+  "gate2": true,
+  "input": true
+ },
+ {
+  "id": "G4B",
+  "stator": {
+   "R": 32.5,
+   "root": 22,
+   "bore": 14,
+   "Q": 15,
+   "neck": 3,
+   "h": 18,
+   "gap": 3
+  },
+  "wire": 0.5,
+  "needle": 1.5,
+  "fill": 0.5,
+  "poles": 14,
+  "kw": 0.9514,
+  "fit": 77,
+  "turns": 39,
+  "bad": [],
+  "tight": [],
+  "tower": 57.3,
+  "wire_m": 28.9,
+  "planned_build": 1.68,
+  "clear": {
+   "iron": 0.684,
+   "tower": 1.5,
+   "coil": 1.28,
+   "holder": 3
+  },
+  "file": [],
+  "gate2": true,
+  "input": true
+ },
+ {
+  "id": "G4C",
+  "stator": {
+   "R": 32.5,
+   "root": 22,
+   "bore": 14,
+   "Q": 15,
+   "neck": 3,
+   "h": 18,
+   "gap": 3
+  },
+  "wire": 0.4,
+  "needle": 1.2,
+  "fill": 0.75,
+  "poles": 16,
+  "kw": 0.9514,
+  "fit": 120,
+  "turns": 90,
+  "bad": [],
+  "tight": [
+   "90 turns wanted, about 120 is the limit"
+  ],
+  "tower": 57.7,
+  "wire_m": 69.7,
+  "planned_build": 2.27,
+  "clear": {
+   "iron": 0.827,
+   "tower": 1.35,
+   "coil": 1.038,
+   "holder": 2.977
+  },
+  "file": [],
+  "gate2": true,
+  "input": true
+ },
+ {
+  "id": "G5A",
+  "stator": {
+   "R": 35,
+   "root": 25,
+   "bore": 17,
+   "Q": 18,
+   "neck": 3,
+   "h": 20,
+   "gap": 3
+  },
+  "wire": 0.5,
+  "needle": 1.5,
+  "fill": 0.25,
+  "poles": 16,
+  "kw": 0.9452,
+  "fit": 59,
+  "turns": 15,
+  "bad": [],
+  "tight": [],
+  "tower": 58.7,
+  "wire_m": 14,
+  "planned_build": 1.12,
+  "clear": {
+   "iron": 0.699,
+   "tower": 1.5,
+   "coil": 1.28,
+   "holder": 2.86
+  },
+  "file": [],
+  "gate2": true,
+  "input": true
+ },
+ {
+  "id": "G5B",
+  "stator": {
+   "R": 35,
+   "root": 25,
+   "bore": 17,
+   "Q": 18,
+   "neck": 3,
+   "h": 20,
+   "gap": 3
+  },
+  "wire": 0.5,
+  "needle": 1.5,
+  "fill": 0.5,
+  "poles": 20,
+  "kw": 0.9452,
+  "fit": 59,
+  "turns": 30,
+  "bad": [],
+  "tight": [],
+  "tower": 59.3,
+  "wire_m": 28.4,
+  "planned_build": 1.68,
+  "clear": {
+   "iron": 0.699,
+   "tower": 1.5,
+   "coil": 1.28,
+   "holder": 2.86
+  },
+  "file": [],
+  "gate2": true,
+  "input": true
+ },
+ {
+  "id": "G5C",
+  "stator": {
+   "R": 35,
+   "root": 25,
+   "bore": 17,
+   "Q": 18,
+   "neck": 3,
+   "h": 20,
+   "gap": 3
+  },
+  "wire": 0.4,
+  "needle": 1.2,
+  "fill": 0.75,
+  "poles": 16,
+  "kw": 0.9452,
+  "fit": 96,
+  "turns": 72,
+  "bad": [],
+  "tight": [
+   "72 turns wanted, about 96 is the limit"
+  ],
+  "tower": 59.7,
+  "wire_m": 70.6,
+  "planned_build": 2.27,
+  "clear": {
+   "iron": 0.848,
+   "tower": 1.35,
+   "coil": 0.759,
+   "holder": 2.934
+  },
+  "file": [],
+  "gate2": true,
+  "input": true
+ },
+ {
+  "id": "G6A",
+  "stator": {
+   "R": 37.5,
+   "root": 27,
+   "bore": 19,
+   "Q": 21,
+   "neck": 2.6,
+   "h": 15,
+   "gap": 3
+  },
+  "wire": 0.5,
+  "needle": 1.5,
+  "fill": 0.25,
+  "poles": 20,
+  "kw": 0.9531,
+  "fit": 59,
+  "turns": 15,
+  "bad": [],
+  "tight": [],
+  "tower": 53.1,
+  "wire_m": 12.8,
+  "planned_build": 0.56,
+  "clear": {
+   "iron": 0.693,
+   "tower": 1.5,
+   "coil": 1.28,
+   "holder": 2.867
+  },
+  "file": [],
+  "gate2": true,
+  "input": true
+ },
+ {
+  "id": "G6B",
+  "stator": {
+   "R": 37.5,
+   "root": 27,
+   "bore": 19,
+   "Q": 21,
+   "neck": 2.6,
+   "h": 15,
+   "gap": 3
+  },
+  "wire": 0.5,
+  "needle": 1.5,
+  "fill": 0.5,
+  "poles": 22,
+  "kw": 0.9531,
+  "fit": 59,
+  "turns": 30,
+  "bad": [],
+  "tight": [],
+  "tower": 53.7,
+  "wire_m": 26,
+  "planned_build": 1.12,
+  "clear": {
+   "iron": 0.693,
+   "tower": 1.5,
+   "coil": 1.28,
+   "holder": 2.867
+  },
+  "file": [],
+  "gate2": true,
+  "input": true
+ },
+ {
+  "id": "G6C",
+  "stator": {
+   "R": 37.5,
+   "root": 27,
+   "bore": 19,
+   "Q": 21,
+   "neck": 2.6,
+   "h": 15,
+   "gap": 3
+  },
+  "wire": 0.4,
+  "needle": 1.2,
+  "fill": 0.75,
+  "poles": 20,
+  "kw": 0.9531,
+  "fit": 94,
+  "turns": 71,
+  "bad": [],
+  "tight": [
+   "71 turns wanted, about 94 is the limit"
+  ],
+  "tower": 54.3,
+  "wire_m": 64.3,
+  "planned_build": 1.82,
+  "clear": {
+   "iron": 0.837,
+   "tower": 1.35,
+   "coil": 1.076,
+   "holder": 2.721
+  },
+  "file": [],
+  "gate2": true,
+  "input": true
+ },
+ {
+  "id": "G7A",
+  "stator": {
+   "R": 42,
+   "root": 30.5,
+   "bore": 23,
+   "Q": 24,
+   "neck": 2.6,
+   "h": 25,
+   "gap": 3
+  },
+  "wire": 0.5,
+  "needle": 1.5,
+  "fill": 0.25,
+  "poles": 26,
+  "kw": 0.9495,
+  "fit": 61,
+  "turns": 15,
+  "bad": [
+   "The teeth are too long for this needle arm. Fit a longer arm and change reach in machine.js"
+  ],
+  "tight": [],
+  "tower": 63.1,
+  "wire_m": 21.9,
+  "planned_build": 0.56
+ },
+ {
+  "id": "G7B",
+  "stator": {
+   "R": 42,
+   "root": 30.5,
+   "bore": 23,
+   "Q": 24,
+   "neck": 2.6,
+   "h": 25,
+   "gap": 3
+  },
+  "wire": 0.5,
+  "needle": 1.5,
+  "fill": 0.5,
+  "poles": 22,
+  "kw": 0.9495,
+  "fit": 61,
+  "turns": 31,
+  "bad": [
+   "The teeth are too long for this needle arm. Fit a longer arm and change reach in machine.js"
+  ],
+  "tight": [],
+  "tower": 63.7,
+  "wire_m": 45.5,
+  "planned_build": 1.12
+ },
+ {
+  "id": "G7C",
+  "stator": {
+   "R": 42,
+   "root": 30.5,
+   "bore": 23,
+   "Q": 24,
+   "neck": 2.6,
+   "h": 25,
+   "gap": 3
+  },
+  "wire": 0.4,
+  "needle": 1.2,
+  "fill": 0.75,
+  "poles": 26,
+  "kw": 0.9495,
+  "fit": 101,
+  "turns": 76,
+  "bad": [
+   "The teeth are too long for this needle arm. Fit a longer arm and change reach in machine.js"
+  ],
+  "tight": [
+   "76 turns wanted, about 101 is the limit"
+  ],
+  "tower": 64.3,
+  "wire_m": 114.6,
+  "planned_build": 1.82
+ },
+ {
+  "id": "G8A",
+  "stator": {
+   "R": 44,
+   "root": 33,
+   "bore": 26,
+   "Q": 36,
+   "neck": 2,
+   "h": 20,
+   "gap": 2.8
+  },
+  "wire": 0.5,
+  "needle": 1.5,
+  "fill": 0.25,
+  "poles": 34,
+  "kw": 0.9525,
+  "fit": 31,
+  "turns": 8,
+  "bad": [],
+  "tight": [
+   "Wire pull puts 4.1 MPa on a tooth; 8 is the assumed limit"
+  ],
+  "tower": 58.1,
+  "wire_m": 15.1,
+  "planned_build": 0.56,
+  "clear": {
+   "iron": 0.621,
+   "tower": 1.5,
+   "coil": 1.28,
+   "holder": 3
+  },
+  "file": [],
+  "gate2": true,
+  "input": true
+ },
+ {
+  "id": "G8B",
+  "stator": {
+   "R": 44,
+   "root": 33,
+   "bore": 26,
+   "Q": 36,
+   "neck": 2,
+   "h": 20,
+   "gap": 2.8
+  },
+  "wire": 0.5,
+  "needle": 1.5,
+  "fill": 0.5,
+  "poles": 38,
+  "kw": 0.9525,
+  "fit": 31,
+  "turns": 16,
+  "bad": [],
+  "tight": [
+   "Wire pull puts 4.1 MPa on a tooth; 8 is the assumed limit"
+  ],
+  "tower": 58.1,
+  "wire_m": 28.4,
+  "planned_build": 0.56,
+  "clear": {
+   "iron": 0.619,
+   "tower": 1.5,
+   "coil": 1.28,
+   "holder": 3
+  },
+  "file": [],
+  "gate2": true,
+  "input": true
+ },
+ {
+  "id": "G8C",
+  "stator": {
+   "R": 44,
+   "root": 33,
+   "bore": 26,
+   "Q": 36,
+   "neck": 2,
+   "h": 20,
+   "gap": 2.8
+  },
+  "wire": 0.4,
+  "needle": 1.2,
+  "fill": 0.75,
+  "poles": 34,
+  "kw": 0.9525,
+  "fit": 53,
+  "turns": 40,
+  "bad": [],
+  "tight": [
+   "40 turns wanted, about 53 is the limit",
+   "Wire pull puts 4.1 MPa on a tooth; 8 is the assumed limit"
+  ],
+  "tower": 58.9,
+  "wire_m": 70.8,
+  "planned_build": 1.36,
+  "clear": {
+   "iron": 0.763,
+   "tower": 1.35,
+   "coil": 0.611,
+   "holder": 3
+  },
+  "file": [],
+  "gate2": true,
+  "input": true
+ }
+]

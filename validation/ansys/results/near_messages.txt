@@ -1,0 +1,14 @@
+ *** WARNING ***                         ELAPSED TIME =       1.699   TIME= 19:00:30
+ All selected contact pairs are initially open.  Rigid body motion can   
+ occur.  You may use auto CNOF by setting KEYOPT(5) to close small       
+ gaps.                                                                   
+--
+ *** WARNING ***                         ELAPSED TIME =       6.292   TIME= 19:00:35
+ Contact element 4200 (real ID 3) status changes abruptly from           
+ no-contact -> contact (with target element 4832).  It may represent a   
+ spurious contact.                                                       
+--
+ *** WARNING ***                         ELAPSED TIME =       7.279   TIME= 19:00:36
+ Contact element 3918 (real ID 3) status changes abruptly from           
+ no-contact -> contact (with target element 4794).  It may represent a   
+ spurious contact.                                                       

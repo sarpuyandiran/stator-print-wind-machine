@@ -1,0 +1,29 @@
+ *** WARNING ***                         ELAPSED TIME =       1.760   TIME= 18:51:20
+ All selected contact pairs are initially open.  Rigid body motion can   
+ occur.  You may use auto CNOF by setting KEYOPT(5) to close small       
+ gaps.                                                                   
+--
+ *** WARNING ***                         ELAPSED TIME =       6.145   TIME= 18:51:25
+ Contact element 4200 (real ID 3) status changes abruptly from           
+ no-contact -> contact (with target element 4832).  It may represent a   
+ spurious contact.                                                       
+--
+ *** WARNING ***                         ELAPSED TIME =       7.474   TIME= 18:51:26
+ Contact element 3918 (real ID 3) status changes abruptly from           
+ no-contact -> contact (with target element 4794).  It may represent a   
+ spurious contact.                                                       
+--
+ *** WARNING ***                         ELAPSED TIME =      32.967   TIME= 18:51:51
+ Contact element 4191 (real ID 3) status changes abruptly from           
+ no-contact -> contact (with target element 4807).  It may represent a   
+ spurious contact.                                                       
+--
+ *** ERROR ***                           ELAPSED TIME =      32.995   TIME= 18:51:51
+ Element 3412 (SOLID185) is turning inside out.                          
+ *** LOAD STEP     2   SUBSTEP    14  NOT COMPLETED.  CUM ITER =     81
+ *** BEGIN BISECTION NUMBER   1    NEW TIME INCREMENT=  0.87500E-02
+--
+ *** ERROR ***                           ELAPSED TIME =     226.403   TIME= 18:55:05
+ Element 3649 (SOLID185) is turning inside out.                          
+ *** LOAD STEP     3   SUBSTEP    30  NOT COMPLETED.  CUM ITER =    600
+ *** BEGIN BISECTION NUMBER   1    NEW TIME INCREMENT=  0.87500E-02

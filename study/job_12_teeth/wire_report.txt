@@ -1,0 +1,15 @@
+28.3 27.8 28.0 28.3 28.3 28.3 27.9 28.3 28.3 27.9 28.0 28.3 
+
+most neighbours of a point: 27
+gap to laid wire, coil by coil: 0.84 0.85 0.83 0.82 0.83 0.84 0.85 0.83 0.82 0.80 0.85 0.83
+full check, gap coil by coil: 0.84 0.85 0.44 0.82 0.83 0.84 0.36 0.83 0.82 0.80 0.29 0.72
+full check: smallest 0.29 mm at coil 10, coils below 0.1 mm: 0
+full check, wire that can still move: 1.01 1.03 0.92 0.97 1.02 1.02 0.95 0.88 1.03 1.01 0.29 1.00
+  near wire: coil 10, 0.29 mm, needle tip r 21.1 angle -435.0, place r 21.9 z 7.1, wire of coil 9, 0 steps below 0.1
+closest: iron at -27.9 7.5 42.8, tower at -18.5 -21.7 21.0
+turns per tooth 27.8 to 28.3
+wire in slot: thickest side 3.21 mm (planned 1.12), end turns 1.25 mm, farthest out 28.44 mm (tooth lip at 28.75)
+wire above tower line reaches r 28.54
+needle gaps: iron 0.65, tower 1.27, wire at rest 0.80 (coil 9, r 28.0 z 26.5)
+most wire taken back 6.2 mm; deepest overlap 0.012 mm; wire length 13.7 m; steps 98797
+solver: 5380807 Newton iterations, 54.5 per step, 920 steps not converged, 416 steps cut in five, residual mean 0.0469 max 22.429 N

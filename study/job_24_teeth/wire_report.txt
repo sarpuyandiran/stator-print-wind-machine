@@ -1,0 +1,38 @@
+28.3 28.3 28.3 28.3 28.3 28.3 28.3 28.3 28.3 28.3 28.3 28.3 28.1 28.3 28.3 28.3 28.3 28.3 28.3 28.3 28.0 28.3 28.3 28.3 
+
+most neighbours of a point: 25
+gap to laid wire, coil by coil: 0.24 0.25 0.26 0.25 0.24 0.25 0.25 0.25 0.23 0.35 0.25 0.36 0.26 0.25 0.25 0.23 0.27 0.29 0.24 0.28 0.23 0.24 0.24 0.25
+full check, gap coil by coil: 0.22 0.20 0.21 0.21 0.21 0.21 0.22 0.19 0.22 0.20 0.20 0.22 0.21 0.20 0.22 0.20 0.20 0.20 0.19 0.20 0.08 0.19 0.18 0.19
+full check: smallest 0.08 mm at coil 20, coils below 0.1 mm: 1
+full check, wire that can still move: 0.22 0.20 0.21 0.21 0.21 0.21 0.22 0.19 0.23 0.20 0.20 0.22 0.21 0.22 0.22 0.20 0.22 0.21 0.19 0.20 0.08 0.22 0.18 0.21
+  near wire: coil 0, 0.22 mm, needle tip r 27.9 angle -307.5, place r 28.6 z 16.6, wire of coil 0, 0 steps below 0.1
+  near wire: coil 1, 0.20 mm, needle tip r 27.9 angle -427.5, place r 28.6 z 4.9, wire of coil 1, 0 steps below 0.1
+  near wire: coil 2, 0.21 mm, needle tip r 27.9 angle -502.5, place r 28.6 z 4.4, wire of coil 2, 0 steps below 0.1
+  near wire: coil 3, 0.21 mm, needle tip r 27.9 angle -592.5, place r 28.6 z 16.4, wire of coil 3, 0 steps below 0.1
+  near wire: coil 4, 0.21 mm, needle tip r 27.9 angle -592.5, place r 28.6 z 16.4, wire of coil 4, 0 steps below 0.1
+  near wire: coil 5, 0.21 mm, needle tip r 27.9 angle -517.5, place r 28.6 z 16.4, wire of coil 5, 0 steps below 0.1
+  near wire: coil 6, 0.22 mm, needle tip r 27.9 angle -412.5, place r 28.6 z 16.4, wire of coil 6, 0 steps below 0.1
+  near wire: coil 7, 0.19 mm, needle tip r 27.9 angle -337.5, place r 28.6 z 15.9, wire of coil 7, 0 steps below 0.1
+  near wire: coil 8, 0.22 mm, needle tip r 27.9 angle -307.5, place r 28.6 z 16.6, wire of coil 0, 0 steps below 0.1
+  near wire: coil 9, 0.20 mm, needle tip r 27.9 angle -367.5, place r 28.6 z 16.1, wire of coil 9, 0 steps below 0.1
+  near wire: coil 10, 0.20 mm, needle tip r 27.9 angle -472.5, place r 28.6 z 16.1, wire of coil 10, 0 steps below 0.1
+  near wire: coil 11, 0.22 mm, needle tip r 27.9 angle -547.5, place r 28.6 z 16.1, wire of coil 11, 0 steps below 0.1
+  near wire: coil 12, 0.21 mm, needle tip r 27.9 angle -562.5, place r 28.6 z 4.6, wire of coil 12, 0 steps below 0.1
+  near wire: coil 13, 0.20 mm, needle tip r 27.9 angle -472.5, place r 28.6 z 16.1, wire of coil 10, 0 steps below 0.1
+  near wire: coil 14, 0.22 mm, needle tip r 27.9 angle -397.5, place r 28.6 z 16.1, wire of coil 14, 0 steps below 0.1
+  near wire: coil 15, 0.20 mm, needle tip r 27.9 angle -292.5, place r 28.6 z 15.6, wire of coil 15, 0 steps below 0.1
+  near wire: coil 16, 0.20 mm, needle tip r 27.9 angle -367.5, place r 28.6 z 16.1, wire of coil 9, 0 steps below 0.1
+  near wire: coil 17, 0.20 mm, needle tip r 27.9 angle -427.5, place r 28.6 z 4.9, wire of coil 1, 0 steps below 0.1
+  near wire: coil 18, 0.19 mm, needle tip r 27.9 angle -532.5, place r 28.6 z 16.4, wire of coil 18, 0 steps below 0.1
+  near wire: coil 19, 0.20 mm, needle tip r 27.9 angle -622.5, place r 28.6 z 4.4, wire of coil 19, 0 steps below 0.1
+  near wire: coil 20, 0.08 mm, needle tip r 27.9 angle -637.5, place r 28.6 z -2.9, wire of coil 20, 3 steps below 0.1
+  near wire: coil 21, 0.19 mm, needle tip r 27.9 angle -532.5, place r 28.6 z 16.4, wire of coil 18, 0 steps below 0.1
+  near wire: coil 22, 0.18 mm, needle tip r 27.9 angle -457.5, place r 28.6 z 16.1, wire of coil 22, 0 steps below 0.1
+  near wire: coil 23, 0.19 mm, needle tip r 27.9 angle -337.5, place r 28.6 z 15.9, wire of coil 7, 0 steps below 0.1
+closest: iron at -14.1 34.0 30.0, tower at 28.5 17.3 15.4
+turns per tooth 28.0 to 28.3
+wire in slot: thickest side 2.05 mm (planned 1.12), end turns 1.09 mm, farthest out 36.38 mm (tooth lip at 36.64)
+wire above tower line reaches r 36.47
+needle gaps: iron 0.81, tower 0.81, wire at rest 0.23 (coil 8, r 29.1 z 45.3)
+most wire taken back 43.2 mm; deepest overlap 0.013 mm; wire length 33.0 m; steps 200478
+solver: 9716839 Newton iterations, 48.5 per step, 471 steps not converged, 255 steps cut in five, residual mean 0.0413 max 26.267 N

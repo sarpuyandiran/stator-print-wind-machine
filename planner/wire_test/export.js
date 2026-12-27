@@ -1,0 +1,17 @@
+/* node export.js file.step machine.gcode out_folder [poles] [turns] : writes the needle path from the G-code and the solid shapes for wire.c */
+const fs=require('fs');global.window={};const W=require('../core.js'),M=W.MACHINE,[,,file,gc,out,poles=20,turns=28,wire=.5,layers=2,needle=1.5,order=0]=process.argv;
+(async()=>{let parts;if(file.startsWith('{')){ // a plain test stator: '{"R":30,"root":20,"bore":12,"Q":12,"h":15}'
+  const {outer,hole,h}=W.sample(JSON.parse(file)),pos=[],idx=[];for(const l of[outer,hole])for(let i=0;i<l.length;i++){const a=l[i],b=l[(i+1)%l.length],k=pos.length/3;for(const [p,z] of[[a,0],[b,0],[b,h],[a,h]])pos.push(p[0],p[1],z);idx.push(k,k+1,k+2,k,k+2,k+3)}parts=[{pos,idx}]}
+ else{const occt=require('../step-reader.js'),k=await occt({wasmBinary:Buffer.from(window.OCCT_WASM,'base64')}),r=k.ReadStepFile(new Uint8Array(fs.readFileSync(file)),{linearUnit:'millimeter',linearDeflectionType:'absolute_value',linearDeflection:.03,angularDeflection:.15});parts=r.meshes.map(m=>({pos:Float64Array.from(m.attributes.position.array),idx:m.index.array}))}
+ const S=W.findStator(parts),D=W.plan(S,{wire:+wire,turns:+turns,needle:+needle,fit:.2,pull:M.wire.pull,layers:+layers,join:'star',poles:+poles,order:+order}),T=D.tower;if(D.bad.length)console.log('REFUSED',D.bad);
+ fs.mkdirSync(out,{recursive:true});
+ // needle tip, read back from the finished G-code (X Y = turning axis, C = angle)
+ const P=[];if(gc==='-')for(const p of D.path)P.push([p.r*Math.cos(p.a),p.r*Math.sin(p.a),p.z,p.a,p.q]);let on=false,q=-1,s={};for(const l of(gc==='-'?'':fs.readFileSync(gc,'utf8')).split('\n')){if(l.startsWith(';PHASE'))on=l.includes('Wind');if(!on)continue;if(l.startsWith('; COIL'))q++;if(!l.startsWith('G1'))continue;for(const m of l.matchAll(/([XYZCF])(-?[\d.]+)/g))s[m[1]]=+m[2];if(s.C===undefined||q<0)continue;const a=s.C*Math.PI/180;P.push([s.X-M.tower[0]-D.reach*Math.cos(a),s.Y-M.tower[1]-D.reach*Math.sin(a),s.Z,a,q])}
+ if(gc!=='-')P.pop() // last move after the winding
+ fs.writeFileSync(out+'/path.txt',P.length+'\n'+P.map(p=>p.join(' ')).join('\n'));
+ const mask=(ps,h,n,o,buf,off)=>{for(let j=0;j<n;j++){const y=o+j*h,x=[];for(const p of ps)for(let i=0,k=p.length-1;i<p.length;k=i++){const a=p[i],b=p[k];if(a[1]>y!==b[1]>y)x.push((b[0]-a[0])*(y-a[1])/(b[1]-a[1])+a[0])}x.sort((a,b)=>a-b);for(let i=0;i+1<x.length;i+=2)for(let c=Math.max(0,Math.ceil((x[i]-o)/h));c<n&&o+c*h<=x[i+1];c++)buf[off+j*n+c]=1}};
+ const hs=.05,so=-Math.ceil(S.R+2.5),ns=Math.round(-2*so/hs)+1,sb=Buffer.alloc(ns*ns);mask(W.section(S.mesh,S.h/2),hs,ns,so,sb,0);fs.writeFileSync(out+'/stator.bin',sb);
+ const ht=.15,to=-Math.max(48,Math.ceil(T.foot+3)),nt=Math.round(-2*to/ht)+1,z0=Math.max(0,T.low-6),nz=Math.ceil((T.H-z0)/ht),tb=Buffer.alloc(nt*nt*nz);for(let i=0;i<nz;i++)mask(T.section(z0+(i+.5)*ht),ht,nt,to,tb,i*nt*nt);fs.writeFileSync(out+'/tower.bin',tb);
+ const a0=Math.atan2(P[0][1],P[0][0]);
+ fs.writeFileSync(out+'/setup.txt',[hs,ns,so,ht,nt,to,z0,nz,T.H,D.h,D.d,D.o.wire,D.nd,a0,T.rn,T.nz,T.low,D.Q,S.neck,S.rootR,S.tipIn,S.R,D.build,D.pitch,D.seq.length].join(' ')+'\n'+D.seq.map(c=>[c.i,c.ph,c.g].join(' ')).join('\n'));
+ console.log({points:P.length,reach:D.reach,H:T.H,build:D.build,d:D.d,neck:S.neck,rootR:S.rootR,tipIn:S.tipIn,R:S.R,rn:T.rn,nz:T.nz,low:T.low,notch:T.notch,rw:T.rw,loop:T.loop,links:[0,1,2].map(T.link),used:D.used.length,xs:[Math.min(...D.used.map(u=>u.x)),Math.max(...D.used.map(u=>u.x))]})})();

@@ -1,0 +1,9 @@
+1  Reading second_stator_12_teeth.step
+   Stator 60.0 mm, 14.0 mm high, 12 teeth, 14 poles
+2  Tower designed, 53 mm high
+3  PrusaSlicer: stator 1 h 51 min, 33 g; tower 1 h 28 min, 33 g
+4  Scoop and winding added: 10 min, 14 m of wire
+6  Checks passed
+
+READY: machine.gcode
+Total about 4 h 14 min with cooling and tool changes. Machine values are design values: do not run it before they are measured.

@@ -1,0 +1,31 @@
+stator [59.97 59.97 14.  ] grip 60.0 print place X 211.0 STL middle [211. 150.   7.] [106.  150.   26.4]
+18043 5324
+iron (np.float64(0.0), 38, [277, 598]) [('carrier_a5', (-1.0, 518, 'T0 on')), ('board_a5', (-1.0, 518, 'T0 on')), ('plain_head_plate', (-1.0, 554, 'T0 on')), ('sensor_t1', (-1.0, 606, 'T0 on')), ('dock_plain_right', (-1.0, 576, 'T0 on')), ('plain_head', (-1.0, 554, 'T0 on')), ('carrier_a4', (-1.0, 576, 'T0 on')), ('board_a4', (-1.0, 576, 'T0 on'))]
+    carrier_a5 T0 on bed 62 33 4
+    board_a5 T0 on bed 62 33 4
+    plain_head_plate T0 on bed 62 -3 4
+    sensor_t1 T0 on bed 62 -21 0
+    dock_plain_right T0 on bed 62 -21 0
+    plain_head T0 on bed 62 -3 4
+    carrier_a4 T0 on bed 62 -21 0
+    board_a4 T0 on bed 62 -21 0
+    guide_bracket T0 on bed 50 175 10
+    guide_foot T0 on bed 50 155 10
+    mast_bar T0 on bed 50 215 10
+    board_a6 T0 on bed 240 45 10
+    scroll_disc T0 on bed 240 45 10
+    tensioner T0 on bed 30 200 60
+    wire_board T0 on bed 30 200 60
+    tension_pad T0 on bed 30 200 100
+    plain_head_pin_b T0 on bed 47 -12 3
+plain (np.float64(0.0), 9, [278, 538]) [('iron_head_plate', (-1.0, 7056, 'T1 on')), ('sensor_t0', (-1.0, 7056, 'T1 on')), ('iron_head_pin_b', (-1.0, 7064, 'T1 on')), ('dock_iron_right', (-1.0, 7134, 'T1 on')), ('iron_head', (-1.0, 7134, 'T1 on')), ('carrier_a3', (-1.0, 7134, 'T1 on')), ('board_a3', (-1.0, 7152, 'T1 on')), ('dock_plain', (-1.0, 7179, 'T1 on'))]
+    iron_head_plate T1 on bed 47 60 64
+    sensor_t0 T1 on bed 47 60 64
+    iron_head_pin_b T1 on bed 47 60 44
+    dock_iron_right T1 on bed 47 6 3
+    iron_head T1 on bed 47 6 3
+    carrier_a3 T1 on bed 47 6 3
+    board_a3 T1 on bed 47 -12 3
+    dock_plain T1 on bed 56 -27 4
+needle (np.float64(0.0), 19, [260, 500]) [('WIRE', (35.1, 11094, 'T2 on')), ('WALLside', (96.5, 17986, 'T2 on'))]
+scoop (np.float64(0.0), 7, [274, 506]) [('WALLside', (68.8, 10188, 'T3 on'))]

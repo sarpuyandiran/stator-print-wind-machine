@@ -1,0 +1,10 @@
+1  Reading normalmotor.step
+   Stator 75.1 mm, 20.0 mm high, 24 teeth, 20 poles
+   Note: Wire pull puts 4.1 MPa on a tooth; 8 is the assumed limit
+2  Tower designed, 59 mm high
+3  PrusaSlicer: stator 3 h 8 min, 50 g; tower 2 h 12 min, 53 g
+4  Scoop and winding added: 19 min, 34 m of wire
+6  Checks passed
+
+READY: machine.gcode
+Total about 6 h 23 min with cooling and tool changes. Machine values are design values: do not run it before they are measured.

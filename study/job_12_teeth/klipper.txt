@@ -1,0 +1,6 @@
+exit 0
+6:FileNotFoundError: [Errno 2] No such file or directory: '/proc/device-tree/model'
+12:FileNotFoundError: [Errno 2] No such file or directory: '/sys/class/dmi/id/product_name'
+INFO:root:Exiting (print time 13103.677s)
+DEBUG:root:Unfreezing garbage collection
+all travel rules kept

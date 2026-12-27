@@ -1,0 +1,6 @@
+node_modules/
+__pycache__/
+*.npz
+validation/cmp_.*
+validation/v3*/
+validation/x_*

@@ -1,0 +1,29 @@
+{
+ "ring": {
+  "teeth": 50,
+  "module": 1,
+  "pressure_angle_deg": 20,
+  "pitch_diameter": 50,
+  "tip_diameter": 48.5,
+  "root_diameter": 52.5,
+  "standard_tip_diameter": 48,
+  "profile_shift": 0,
+  "face_width": 4.6,
+  "pin_diameter": 1.75,
+  "distance_between_two_pins": 47.389,
+  "note": "Zero backlash value; allow +0.05 to +0.15 mm. Tips bored to 48.5 on purpose: full teeth would interfere with the pinion root."
+ },
+ "pinion": {
+  "teeth": 17,
+  "module": 1,
+  "pressure_angle_deg": 20,
+  "pitch_diameter": 17,
+  "tip_diameter": 19,
+  "root_diameter": 14.5,
+  "bore": 5,
+  "material": "steel, bought"
+ },
+ "centre_distance": 16.5,
+ "ratio": "50:17 = 2.941",
+ "contact_ratio": 1.62
+}

@@ -1,0 +1,14 @@
+/* node cases.js out_folder : plans the 24 made-up cases of the study and writes the input of the wire simulation */
+const fs=require('fs'),path=require('path'),{spawnSync}=require('child_process'),WD=path.join(__dirname,'../planner'),W=require(path.join(WD,'core.js')),out=process.argv[2];
+const G={G1:{R:25,root:16,bore:10,Q:9,neck:4,h:25,gap:3},G2:{R:30,root:20,bore:12,Q:12,neck:3,h:15,gap:3},G3:{R:40,root:27,bore:18,Q:12,neck:5,h:20,gap:3.4},G4:{R:32.5,root:22,bore:14,Q:15,neck:3,h:18,gap:3},G5:{R:35,root:25,bore:17,Q:18,neck:3,h:20,gap:3},G6:{R:37.5,root:27,bore:19,Q:21,neck:2.6,h:15,gap:3},G7:{R:42,root:30.5,bore:23,Q:24,neck:2.6,h:25,gap:3},G8:{R:44,root:33,bore:26,Q:36,neck:2,h:20,gap:2.8}};
+const V={A:{wire:.5,needle:1.5,fill:.25,pole:0},B:{wire:.5,needle:1.5,fill:.5,pole:1},C:{wire:.4,needle:1.2,fill:.75,pole:0}};
+const mesh=o=>{const {outer,hole,h}=W.sample(o),pos=[],idx=[];for(const l of[outer,hole])for(let i=0;i<l.length;i++){const a=l[i],b=l[(i+1)%l.length],k=pos.length/3;for(const [p,z] of[[a,0],[b,0],[b,h],[a,h]])pos.push(p[0],p[1],z);idx.push(k,k+1,k+2,k,k+2,k+3)}return[{pos,idx}]};
+const L=[];for(const [g,o] of Object.entries(G))for(const [v,w] of Object.entries(V)){const id=g+v,c={id,stator:o,wire:w.wire,needle:w.needle,fill:w.fill};L.push(c);
+  try{const S=W.findStator(mesh(o)),pc=W.poleChoices(S.Q,2).sort((a,b)=>b[1]-a[1]||a[0]-b[0]);c.poles=pc[Math.min(w.pole,pc.length-1)][0];c.kw=+pc[Math.min(w.pole,pc.length-1)][1].toFixed(4);
+    const P=t=>W.plan(S,{wire:w.wire,turns:t,needle:w.needle,fit:.2,pull:W.MACHINE.wire.pull,layers:2,join:'star',poles:c.poles});let m=0;try{m=P(400).used.length}catch(e){for(let t=1;t<400;t++){try{if(P(t).used.length<t)break;m=t}catch(e){break}}}
+    c.fit=m;c.turns=Math.max(3,Math.round(m*w.fill));const D=P(c.turns);c.bad=D.bad;c.tight=D.tight;c.tower=+D.tower.top.toFixed(1);c.wire_m=+D.wire.toFixed(1);c.planned_build=+D.build.toFixed(2);
+    if(!D.bad.length){const k=W.clearance(D,2);c.clear=Object.fromEntries(['iron','tower','coil','holder'].map(n=>[n,+k[n].toFixed(3)]));const z=W.gcode(D,W.slice(D)),cg=W.checkGcode(D,z);c.file=cg.problems;c.gate2=k.iron>=.15&&k.tower>=.3&&k.coil>=.15&&k.holder>=1&&!cg.problems.length;
+      const d=path.join(out,id);fs.mkdirSync(d,{recursive:true});fs.writeFileSync(d+'/_m.gcode',z);const r=spawnSync(process.execPath,[path.join(WD,'wire_test/export.js'),JSON.stringify(o),d+'/_m.gcode',d,c.poles,c.turns,w.wire,2,w.needle],{encoding:'utf8'});fs.unlinkSync(d+'/_m.gcode');c.input=r.status===0&&!/REFUSED/.test(r.stdout);if(!c.input)c.error=(r.stderr+r.stdout).slice(-300)}
+  }catch(e){c.bad=[e.message]}
+  console.log(id,o.Q+'T',2*o.R+'mm',c.poles+'p',c.turns+'/'+c.fit,'turns',c.bad?.length?'GATE1 '+c.bad.join('; '):(c.gate2?'ok ':'GATE2 ')+JSON.stringify(c.clear)+(c.file?.length?c.file.join(';'):'')+' '+c.wire_m+' m '+(c.input?'':'NOINPUT '+c.error))}
+fs.writeFileSync(path.join(__dirname,'cases.json'),JSON.stringify(L,null,1));

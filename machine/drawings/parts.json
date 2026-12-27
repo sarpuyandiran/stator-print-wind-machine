@@ -1,0 +1,1023 @@
+[
+ {
+  "name": "shuttle",
+  "title": "Tool shuttle",
+  "quantity": 1,
+  "bodies": [
+   "shuttle"
+  ],
+  "material": "6061-T6",
+  "made": "machine",
+  "mass_g": 42.6,
+  "box": [
+   52.0,
+   8.0,
+   41.0
+  ],
+  "box_min": [
+   -26.0,
+   19.0,
+   -6.0
+  ],
+  "box_max": [
+   26.0,
+   27.0,
+   35.0
+  ],
+  "fits": [
+   "Coupling pin bores 2x Ø5.02: ream 5 F8 (5.010 to 5.028), 10 deep. The bought 5 h8 pins must slide in. Spacing 22 ±0.01: drill in one setup, same jig as the tool plates",
+   "Lock bore Ø4.1 H11, through: locking pin slides",
+   "Magnet pockets 3x Ø6.1 +0.1, 3.1 deep: 6x3 magnets glued flush, watch the polarity",
+   "Front face flat within 0.05"
+  ],
+  "threads": [],
+  "mates": "Bolted to the MGN12H carriage with four M3. All four tools couple to its front face"
+ },
+ {
+  "name": "backplate",
+  "title": "Tool backplate",
+  "quantity": 2,
+  "bodies": [
+   "needle_head_plate",
+   "scoop_plate"
+  ],
+  "material": "6061-T6",
+  "made": "machine",
+  "mass_g": 41.6,
+  "box": [
+   66.0,
+   19.0,
+   45.5
+  ],
+  "box_min": [
+   -32.0,
+   8.0,
+   -5.0
+  ],
+  "box_max": [
+   34.0,
+   27.0,
+   40.5
+  ],
+  "fits": [
+   "Pin holes 2x Ø5: ream 5 H7, bought 5 h8 pins 5x16 glued or pressed in so that they stand 1 mm above the lug. Spacing 22 ±0.01, same jig as the shuttle",
+   "Lock bore Ø4.1 H11 through plate and boss",
+   "Magnet pockets 3x Ø6.1 +0.1, 3.1 deep",
+   "Back face flat within 0.05"
+  ],
+  "threads": [],
+  "mates": "Back face lies on the shuttle; front face on the needle housing (one) or the scoop neck (other); ears hang in the dock; servo tab at the lower right"
+ },
+ {
+  "name": "backplate_head",
+  "title": "Backplate for print heads",
+  "quantity": 2,
+  "bodies": [
+   "iron_head_plate",
+   "plain_head_plate"
+  ],
+  "material": "6061-T6",
+  "made": "machine",
+  "mass_g": 68.0,
+  "box": [
+   64.0,
+   14.0,
+   79.5
+  ],
+  "box_min": [
+   -32.0,
+   13.0,
+   -39.0
+  ],
+  "box_max": [
+   32.0,
+   27.0,
+   40.5
+  ],
+  "fits": [
+   "Pin holes 2x Ø5: ream 5 H7, spacing 22 ±0.01, same jig as the shuttle",
+   "Magnet pockets 3x Ø6.1 +0.1, 3.1 deep",
+   "Back face flat within 0.05"
+  ],
+  "threads": [],
+  "mates": "Shuttle behind, print head in front, dock under the ears"
+ },
+ {
+  "name": "servo_tab",
+  "title": "Servo tab for the locking pin",
+  "quantity": 2,
+  "bodies": [
+   "needle_head_tab",
+   "scoop_tab"
+  ],
+  "material": "6061-T6",
+  "made": "machine",
+  "mass_g": 2.7,
+  "box": [
+   4.0,
+   34.0,
+   16.0
+  ],
+  "box_min": [
+   26.0,
+   -21.0,
+   -5.0
+  ],
+  "box_max": [
+   30.0,
+   13.0,
+   11.0
+  ],
+  "fits": [
+   "Window 23.4 x 12.4 +0.2: micro servo 9 g drops in. Measure the bought servo first",
+   "M2 threads leave 1.2 mm beside them: go slowly"
+  ],
+  "threads": [
+   "M2 through (servo_screws)",
+   "M2 x 3 deep (to_wing)"
+  ],
+  "mates": "Stands on the front of the tool backplate, held by two M2 screws from behind"
+ },
+ {
+  "name": "needle_housing",
+  "title": "Needle head housing",
+  "quantity": 1,
+  "bodies": [
+   "housing"
+  ],
+  "material": "6061-T6",
+  "made": "machine",
+  "mass_g": 119.2,
+  "box": [
+   34.0,
+   86.0,
+   45.0
+  ],
+  "box_min": [
+   -17.0,
+   -67.0,
+   -11.0
+  ],
+  "box_max": [
+   17.0,
+   19.0,
+   34.0
+  ],
+  "fits": [
+   "Bearing seats 2x Ø16 H7, 5 deep, for bearings 688 (8 x 16 x 5). Coaxial within 0.02: bore in one setup if possible",
+   "Bore Ø12 through: no contact with the shaft",
+   "Motor slot 22.4 wide: NEMA 14 pilot Ø22 slides, 4 mm travel for belt tension"
+  ],
+  "threads": [
+   "M3 x 6 deep (to_backplate)",
+   "M3 x 5 deep (brake_screws_r)",
+   "M3 x 5 deep (brake_screws_l)"
+  ],
+  "mates": "Bearings, NEMA 14 motor under it, tool backplate behind, two brake side plates left and right"
+ },
+ {
+  "name": "needle_arm",
+  "title": "Needle arm",
+  "quantity": 1,
+  "bodies": [
+   "needle_arm"
+  ],
+  "material": "6061-T6",
+  "made": "machine",
+  "mass_g": 62.0,
+  "box": [
+   37.0,
+   24.0,
+   40.0
+  ],
+  "box_min": [
+   -26.0,
+   -12.0,
+   -93.0
+  ],
+  "box_max": [
+   11.0,
+   12.0,
+   -53.0
+  ],
+  "fits": [
+   "Shaft bore Ø8 H7, 20 deep: hollow shaft 8 h6 pushes in, clamped by two M3 set screws",
+   "Needle bore Ø4 H7, 11.5 deep: needle shank Ø4, held by one M3 set screw",
+   "Axle hole Ø3 H7 through: dowel 3 m6 pressed in",
+   "Wheel slot 4.6 +0.1 wide, 17.5 deep: 4 mm cutter from below. Bearing V623 (12 x 4) runs in it",
+   "Bore Ø1.6 and slot edges polished: the wire runs here"
+  ],
+  "threads": [
+   "M3 x 5 deep (needle_screw)",
+   "M3 x 8 deep (clamp_screws)"
+  ],
+  "mates": "Hollow shaft on top, needle at the left, grooved bearing in the slot"
+ },
+ {
+  "name": "hollow_shaft",
+  "title": "Hollow shaft",
+  "quantity": 1,
+  "bodies": [
+   "hollow_shaft"
+  ],
+  "material": "304 stainless",
+  "made": "turn then grind",
+  "mass_g": 34.9,
+  "box": [
+   8.0,
+   8.0,
+   117.0
+  ],
+  "box_min": [
+   -4.0,
+   -4.0,
+   -73.0
+  ],
+  "box_max": [
+   4.0,
+   4.0,
+   44.0
+  ],
+  "fits": [
+   "Outside Ø8 h6, ground, over the whole length: two bearings 688, pulley bore 8 and needle arm bore 8 H7",
+   "Bore Ø4, polished, no scratch. Mouth rounded R0.9 and polished",
+   "Straight within 0.05"
+  ],
+  "threads": [],
+  "mates": "Bearings, 64-tooth pulley, clamp collar, needle arm"
+ },
+ {
+  "name": "lock_pin",
+  "title": "Locking pin 4 mm",
+  "quantity": 2,
+  "bodies": [
+   "needle_head_lock",
+   "scoop_lock"
+  ],
+  "material": "Silver steel",
+  "made": "turn then grind",
+  "mass_g": 2.3,
+  "box": [
+   4.0,
+   24.0,
+   4.0
+  ],
+  "box_min": [
+   17.0,
+   3.0,
+   12.0
+  ],
+  "box_max": [
+   21.0,
+   27.0,
+   16.0
+  ],
+  "fits": [
+   "Ø4 h6: must fall through a 4.1 mm hole by its own weight",
+   "M2 cross hole 20.5 mm from the tip; tap before hardening"
+  ],
+  "threads": [
+   "M2 through (link_screw)"
+  ],
+  "mates": "Slides through the boss of the tool backplate into the shuttle. Moved by the servo arm"
+ },
+ {
+  "name": "wire_brake",
+  "title": "Brake table",
+  "quantity": 1,
+  "bodies": [
+   "wire_brake"
+  ],
+  "material": "6061-T6",
+  "made": "machine",
+  "mass_g": 16.0,
+  "box": [
+   26.0,
+   55.0,
+   10.0
+  ],
+  "box_min": [
+   -13.0,
+   -42.0,
+   56.0
+  ],
+  "box_max": [
+   13.0,
+   13.0,
+   66.0
+  ],
+  "fits": [
+   "Servo window 12.4 x 23.4 +0.2: measure the bought servo first",
+   "Wire hole Ø2, both ends rounded and polished",
+   "Top of the anvil polished"
+  ],
+  "threads": [
+   "M2 through (servo_screws)",
+   "M2 x 6 deep (side_screws_r)",
+   "M2 x 6 deep (side_screws_l)"
+  ],
+  "mates": "Between the two brake side plates. The brake servo hangs in the window"
+ },
+ {
+  "name": "brake_side",
+  "title": "Brake side plate",
+  "quantity": 2,
+  "bodies": [
+   "brake_side_l",
+   "brake_side_r"
+  ],
+  "material": "6061-T6",
+  "made": "machine",
+  "mass_g": 12.0,
+  "box": [
+   4.0,
+   26.0,
+   54.0
+  ],
+  "box_min": [
+   0.0,
+   -12.0,
+   22.0
+  ],
+  "box_max": [
+   4.0,
+   14.0,
+   76.0
+  ],
+  "fits": [
+   "Top edges rounded R1.5 and polished: the wire may touch them"
+  ],
+  "threads": [],
+  "mates": "Outside of the needle housing, carries brake table and brake roof"
+ },
+ {
+  "name": "brake_roof",
+  "title": "Brake roof",
+  "quantity": 1,
+  "bodies": [
+   "brake_roof"
+  ],
+  "material": "6061-T6",
+  "made": "machine",
+  "mass_g": 5.9,
+  "box": [
+   26.0,
+   20.0,
+   5.0
+  ],
+  "box_min": [
+   -13.0,
+   -6.0,
+   71.0
+  ],
+  "box_max": [
+   13.0,
+   14.0,
+   76.0
+  ],
+  "fits": [
+   "Eyelet hole Ø9 +0.1: ceramic eyelet, body Ø8.8, glued. Measure the bought eyelet first",
+   "Top edges R1.5, polished"
+  ],
+  "threads": [
+   "M2 x 6 deep (side_screws_r)",
+   "M2 x 6 deep (side_screws_l)"
+  ],
+  "mates": "Between the two brake side plates, 71 mm above the zero plane of the head"
+ },
+ {
+  "name": "scoop_body",
+  "title": "Scoop body",
+  "quantity": 1,
+  "bodies": [
+   "scoop_body"
+  ],
+  "material": "6061-T6",
+  "made": "machine",
+  "mass_g": 52.5,
+  "box": [
+   50.0,
+   58.7,
+   11.0
+  ],
+  "box_min": [
+   -25.0,
+   -42.5,
+   -9.0
+  ],
+  "box_max": [
+   25.0,
+   16.2,
+   2.0
+  ],
+  "fits": [
+   "Boss Ø48.4 h9 (48.338 to 48.400): the scroll disc turns on it with about 0.1 to 0.2 mm play. Smooth",
+   "Motor bore Ø22.4: NEMA 14 pilot Ø22 and the 17-tooth pinion pass through. Its centre is 16.5 ±0.03 from the centre of the boss (gear distance)"
+  ],
+  "threads": [
+   "M3 x 9 deep (to_plate)"
+  ],
+  "mates": "Motor on top, scroll disc around the boss, finger plate below, scoop neck on top at the back"
+ },
+ {
+  "name": "scoop_neck",
+  "title": "Scoop neck",
+  "quantity": 1,
+  "bodies": [
+   "scoop_neck"
+  ],
+  "material": "6061-T6",
+  "made": "machine",
+  "mass_g": 29.5,
+  "box": [
+   26.0,
+   8.0,
+   54.0
+  ],
+  "box_min": [
+   -13.0,
+   5.0,
+   2.0
+  ],
+  "box_max": [
+   13.0,
+   13.0,
+   56.0
+  ],
+  "fits": [
+   "Bottom end square to the back face within 0.05"
+  ],
+  "threads": [
+   "M4 x 12 deep (to_body)",
+   "M3 through (to_backplate)"
+  ],
+  "mates": "Scoop body below (two M4), tool backplate behind (four M3)"
+ },
+ {
+  "name": "scroll_disc",
+  "title": "Scroll disc",
+  "quantity": 1,
+  "bodies": [
+   "scroll_disc"
+  ],
+  "material": "6061-T6",
+  "made": "machine then coat as \"Milled, wire-cut and anodized\"",
+  "mass_g": 126.7,
+  "box": [
+   135.94,
+   135.96,
+   4.6
+  ],
+  "box_min": [
+   -67.94,
+   -67.98,
+   -8.2
+  ],
+  "box_max": [
+   68.0,
+   67.98,
+   -3.6
+  ],
+  "fits": [
+   "Tooth tips bored to Ø48.5 H8: runs on the 48.4 boss of the scoop body",
+   "Three spiral grooves 4.3 +0.1 wide, 3.2 deep: steel pins Ø4 h8 slide. Milled with a 4 mm cutter",
+   "Hard anodize after machining, 20 to 30 µm, then check bore and grooves",
+   "Teeth: see gear data"
+  ],
+  "threads": [],
+  "mates": "Steel pinion with 17 teeth inside, three 4 mm pins of the fingers in the grooves, scoop body boss in the middle"
+ },
+ {
+  "name": "finger_plate",
+  "title": "Finger plate",
+  "quantity": 1,
+  "bodies": [
+   "finger_plate"
+  ],
+  "material": "6061-T6",
+  "made": "machine",
+  "mass_g": 67.8,
+  "box": [
+   114.41,
+   124.44,
+   5.0
+  ],
+  "box_min": [
+   -44.41,
+   -64.22,
+   -14.0
+  ],
+  "box_max": [
+   70.0,
+   60.22,
+   -9.0
+  ],
+  "fits": [
+   "Slots 3x 4.6 +0.1 wide: 4 mm pins pass with play",
+   "Rail threads M2: 13.5, 28.5, 43.5, 58.5 mm from the middle, 11 mm beside the slot line. Measure the hole spacing (15 mm) of the bought MGN7 rails first",
+   "Under side flat within 0.05"
+  ],
+  "threads": [
+   "M2 through (rail_1)"
+  ],
+  "mates": "Scoop body above, three MGN7 rails, 60 mm long, below"
+ },
+ {
+  "name": "finger",
+  "title": "Scoop finger",
+  "quantity": 3,
+  "bodies": [
+   "finger_1",
+   "finger_2",
+   "finger_3"
+  ],
+  "material": "6061-T6",
+  "made": "machine",
+  "mass_g": 26.4,
+  "box": [
+   32.0,
+   26.0,
+   60.0
+  ],
+  "box_min": [
+   -12.0,
+   -17.5,
+   -58.0
+  ],
+  "box_max": [
+   20.0,
+   8.5,
+   2.0
+  ],
+  "fits": [
+   "Pin hole Ø4 H7, 6 deep from the top of the boss: dowel 4 m6 x 20 pressed in, stands 14 mm above the boss",
+   "Grip face with the soft pad: straight within 0.05"
+  ],
+  "threads": [],
+  "mates": "Bolted under an MGN7C carriage with three M2 screws. TPU pad glued below the ledge"
+ },
+ {
+  "name": "dock",
+  "title": "Dock side plate",
+  "quantity": 8,
+  "bodies": [
+   "dock_iron",
+   "dock_iron_right",
+   "dock_plain",
+   "dock_plain_right",
+   "dock_needle",
+   "dock_needle_right",
+   "dock_scoop",
+   "dock_scoop_right"
+  ],
+  "material": "6061-T6",
+  "made": "machine",
+  "mass_g": 39.7,
+  "box": [
+   6.0,
+   79.0,
+   46.0
+  ],
+  "box_min": [
+   0.0,
+   -60.0,
+   14.0
+  ],
+  "box_max": [
+   6.0,
+   19.0,
+   60.0
+  ],
+  "fits": [
+   "Edge under the ear (step at 20 mm height) flat and smooth",
+   "Countersunk from both sides: the left and the right plate are the same"
+  ],
+  "threads": [],
+  "mates": "Cross bar at the front, ear of the tool backplate on the step"
+ },
+ {
+  "name": "dock_cross",
+  "title": "Dock cross bar",
+  "quantity": 4,
+  "bodies": [
+   "dock_iron_cross",
+   "dock_plain_cross",
+   "dock_needle_cross",
+   "dock_scoop_cross"
+  ],
+  "material": "6061-T6",
+  "made": "machine",
+  "mass_g": 24.2,
+  "box": [
+   56.0,
+   9.0,
+   20.0
+  ],
+  "box_min": [
+   -28.0,
+   -60.0,
+   40.0
+  ],
+  "box_max": [
+   28.0,
+   -51.0,
+   60.0
+  ],
+  "fits": [
+   "Length 56 ±0.05: sets the distance between the side plates"
+  ],
+  "threads": [
+   "M3 x 9 deep (side_screws_r)",
+   "M3 x 9 deep (side_screws_l)"
+  ],
+  "mates": "Between the two side plates; two M5 screws into the dock bar of the frame"
+ },
+ {
+  "name": "guide_bracket",
+  "title": "Wire guide plate",
+  "quantity": 1,
+  "bodies": [
+   "guide_bracket"
+  ],
+  "material": "6061-T6",
+  "made": "machine",
+  "mass_g": 54.5,
+  "box": [
+   48.0,
+   5.0,
+   90.0
+  ],
+  "box_min": [
+   -14.0,
+   5.0,
+   -22.0
+  ],
+  "box_max": [
+   34.0,
+   10.0,
+   68.0
+  ],
+  "fits": [],
+  "threads": [
+   "M3 x 12 deep (to_foot)"
+  ],
+  "mates": "Front of the mast bar (two M5), foot below"
+ },
+ {
+  "name": "guide_foot",
+  "title": "Wire guide foot",
+  "quantity": 1,
+  "bodies": [
+   "guide_foot"
+  ],
+  "material": "6061-T6",
+  "made": "machine",
+  "mass_g": 13.3,
+  "box": [
+   32.0,
+   22.0,
+   8.0
+  ],
+  "box_min": [
+   -14.0,
+   -9.0,
+   -30.0
+  ],
+  "box_max": [
+   18.0,
+   13.0,
+   -22.0
+  ],
+  "fits": [
+   "Eyelet hole Ø9 +0.1: ceramic eyelet, body Ø8.8, glued. Measure the bought eyelet first"
+  ],
+  "threads": [],
+  "mates": "Screwed under the wire guide plate with two M3"
+ },
+ {
+  "name": "wire_board",
+  "title": "Wire board",
+  "quantity": 1,
+  "bodies": [
+   "wire_board"
+  ],
+  "material": "6061-T6",
+  "made": "machine",
+  "mass_g": 355.6,
+  "box": [
+   215.0,
+   5.0,
+   155.0
+  ],
+  "box_min": [
+   -165.0,
+   30.0,
+   -10.0
+  ],
+  "box_max": [
+   50.0,
+   35.0,
+   145.0
+  ],
+  "fits": [
+   "Flat within 0.3: the wheels on it must stay in one plane"
+  ],
+  "threads": [],
+  "mates": "Back of the mast bar (four M5). Carries four posts, tensioner, wire inlet block and two switch blocks"
+ },
+ {
+  "name": "wheel_post",
+  "title": "Post for the wire board",
+  "quantity": 4,
+  "bodies": [
+   "hinge_post",
+   "stop_post_l",
+   "stop_post_r",
+   "top_post"
+  ],
+  "material": "6061-T6",
+  "made": "turn",
+  "mass_g": 6.0,
+  "box": [
+   11.99,
+   12.0,
+   26.0
+  ],
+  "box_min": [
+   -5.99,
+   -6.0,
+   0.0
+  ],
+  "box_max": [
+   6.0,
+   6.0,
+   26.0
+  ],
+  "fits": [
+   "Both ends square to the axis within 0.05: the wheels stand on them"
+  ],
+  "threads": [
+   "M4 x 9 deep (screw_top)",
+   "M4 x 9 deep (screw_bottom)"
+  ],
+  "mates": "Wire board behind (M4 screw), shoulder screw 5 mm in front of the two long ones"
+ },
+ {
+  "name": "tension_pad",
+  "title": "Spacer behind the tensioner",
+  "quantity": 1,
+  "bodies": [
+   "tension_pad"
+  ],
+  "material": "6061-T6",
+  "made": "turn",
+  "mass_g": 15.6,
+  "box": [
+   50.0,
+   50.0,
+   3.0
+  ],
+  "box_min": [
+   -25.0,
+   -25.0,
+   0.0
+  ],
+  "box_max": [
+   25.0,
+   25.0,
+   3.0
+  ],
+  "fits": [
+   "Both faces parallel within 0.05. Cut or turn it to the thickness that brings the groove of the tensioner in line with the wheels"
+  ],
+  "threads": [],
+  "mates": "Between wire board and tensioner"
+ },
+ {
+  "name": "inlet_block",
+  "title": "Wire inlet block",
+  "quantity": 1,
+  "bodies": [
+   "inlet_block"
+  ],
+  "material": "6061-T6",
+  "made": "machine",
+  "mass_g": 9.6,
+  "box": [
+   8.0,
+   37.0,
+   14.0
+  ],
+  "box_min": [
+   0.0,
+   -7.0,
+   -7.0
+  ],
+  "box_max": [
+   8.0,
+   30.0,
+   7.0
+  ],
+  "fits": [
+   "Eyelet hole Ø9 +0.1: ceramic eyelet, body Ø8.8, glued. Measure the bought eyelet first"
+  ],
+  "threads": [
+   "M3 x 10 deep (screws)"
+  ],
+  "mates": "Front of the wire board (two M3 from behind)"
+ },
+ {
+  "name": "spring_arm",
+  "title": "Slack arm",
+  "quantity": 1,
+  "bodies": [
+   "spring_arm"
+  ],
+  "material": "6061-T6",
+  "made": "machine",
+  "mass_g": 10.1,
+  "box": [
+   82.0,
+   14.0,
+   4.0
+  ],
+  "box_min": [
+   -7.0,
+   -7.0,
+   0.0
+  ],
+  "box_max": [
+   75.0,
+   7.0,
+   4.0
+  ],
+  "fits": [
+   "Pivot hole Ø5.1 +0.05: turns on a shoulder screw Ø5"
+  ],
+  "threads": [
+   "M4 through (axle)"
+  ],
+  "mates": "Post on the wire board, arm wheel (shoulder screw 5 x 10, M4 thread), torsion spring beside it"
+ },
+ {
+  "name": "wire_stand",
+  "title": "Wire spool base",
+  "quantity": 1,
+  "bodies": [
+   "wire_stand"
+  ],
+  "material": "6061-T6",
+  "made": "machine",
+  "mass_g": 67.4,
+  "box": [
+   40.0,
+   128.0,
+   5.0
+  ],
+  "box_min": [
+   -20.0,
+   -64.0,
+   0.0
+  ],
+  "box_max": [
+   20.0,
+   64.0,
+   5.0
+  ],
+  "fits": [],
+  "threads": [],
+  "mates": "On the mast bar (two M5), two spool cheeks on top"
+ },
+ {
+  "name": "spool_cheek",
+  "title": "Wire spool cheek",
+  "quantity": 2,
+  "bodies": [
+   "cheek_front",
+   "cheek_back"
+  ],
+  "material": "6061-T6",
+  "made": "machine",
+  "mass_g": 40.1,
+  "box": [
+   35.48,
+   8.0,
+   75.0
+  ],
+  "box_min": [
+   -17.73,
+   -8.0,
+   5.0
+  ],
+  "box_max": [
+   17.75,
+   0.0,
+   80.0
+  ],
+  "fits": [
+   "Slot 10.4 +0.2: spool axle Ø10.4 in the model lies in it. Fit it to the real axle, 0.3 mm play"
+  ],
+  "threads": [
+   "M4 x 12 deep (to_base)"
+  ],
+  "mates": "Stands on the wire spool base, two M4 from below"
+ },
+ {
+  "name": "filament_arm",
+  "title": "Filament arm, top plate",
+  "quantity": 2,
+  "bodies": [
+   "filament_arm_iron",
+   "filament_arm_plain"
+  ],
+  "material": "6061-T6",
+  "made": "machine",
+  "mass_g": 23.2,
+  "box": [
+   38.0,
+   40.0,
+   6.0
+  ],
+  "box_min": [
+   -20.0,
+   -20.0,
+   0.0
+  ],
+  "box_max": [
+   18.0,
+   20.0,
+   6.0
+  ],
+  "fits": [],
+  "threads": [],
+  "mates": "On the top bar of the frame (two M5), side plate below"
+ },
+ {
+  "name": "filament_drop",
+  "title": "Filament arm, side plate",
+  "quantity": 2,
+  "bodies": [
+   "filament_drop_iron",
+   "filament_drop_plain"
+  ],
+  "material": "6061-T6",
+  "made": "machine",
+  "mass_g": 116.7,
+  "box": [
+   8.0,
+   40.0,
+   138.0
+  ],
+  "box_min": [
+   8.0,
+   -20.0,
+   -138.0
+  ],
+  "box_max": [
+   16.0,
+   20.0,
+   0.0
+  ],
+  "fits": [
+   "Recess Ø20 H8, 2 deep: end of the spool rod sits in it without play"
+  ],
+  "threads": [
+   "M4 x 14 deep (to_top)"
+  ],
+  "mates": "Top plate above, spool rod at the lower end"
+ },
+ {
+  "name": "filament_rod",
+  "title": "Filament spool rod",
+  "quantity": 2,
+  "bodies": [
+   "filament_rod_iron",
+   "filament_rod_plain"
+  ],
+  "material": "6061-T6",
+  "made": "turn",
+  "mass_g": 66.5,
+  "box": [
+   76.0,
+   26.0,
+   26.0
+  ],
+  "box_min": [
+   14.0,
+   -13.0,
+   -13.0
+  ],
+  "box_max": [
+   90.0,
+   13.0,
+   13.0
+  ],
+  "fits": [
+   "End Ø20 h8 sits in the recess of the side plate"
+  ],
+  "threads": [
+   "M5 x 16 deep (screw)"
+  ],
+  "mates": "Side plate (M5 countersunk screw from the inside)"
+ }
+]
