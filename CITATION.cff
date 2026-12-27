@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite it as below.
+title: "Multi-tool machine for 3D printing and needle winding of electric motor stators: models, code and simulation data"
+type: software
+authors:
+  - family-names: Uyandiran
+    given-names: Ali Sarp
+    affiliation: Czech Technical University in Prague
+version: 1.0.0
+date-released: "2026-12-27"
+license: MIT
+repository-code: https://github.com/sarpuyandiran/stator-print-wind-machine

@@ -1,0 +1,11 @@
+{
+  "title": "Multi-tool machine for 3D printing and needle winding of electric motor stators: models, code and simulation data",
+  "upload_type": "software",
+  "creators": [{"name": "Uyandiran, Ali Sarp", "affiliation": "Czech Technical University in Prague, Faculty of Mechanical Engineering, Department of Instrumentation and Control Engineering"}],
+  "description": "<p>Design files, planning software, wire simulation, validation cases and results of a machine concept that prints a motor stator, prints a winding holder for it, transfers the stator to the holder and winds it with a needle. The data set covers 26 stator and winding configurations. The study is computational: the machine has not been built and no stator has been wound.</p>",
+  "keywords": ["needle winding", "additive manufacturing", "process planning", "wire simulation", "electric motor", "multi-tool machine"],
+  "license": "mit",
+  "access_right": "open",
+  "version": "1.0.0",
+  "notes": "Code: MIT. Models, drawings, input files, data and results: CC BY 4.0 (see LICENSE-DATA). Libraries by others keep their own licences (see THIRD_PARTY.md)."
+}
